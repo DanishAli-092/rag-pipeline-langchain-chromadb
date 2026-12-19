@@ -1,0 +1,21 @@
+Machine Learning Introduction
+
+Machine Learning (ML) is a branch of artificial intelligence (AI) that enables computers to learn from data and make predictions or decisions without being explicitly programmed for every task. It uses algorithms to identify patterns in data and improve performance through experience.
+
+Key Features:
+- Learns patterns from data
+- Improves performance with experience
+- Makes predictions and decisions
+- Works with structured and unstructured data
+
+Main Types of Machine Learning:
+- Supervised Learning
+- Unsupervised Learning
+- Reinforcement Learning
+
+Common Applications:
+- Email spam detection
+- Product recommendations
+- Fraud detection
+- Image and speech recognition
+- Predictive maintenance
