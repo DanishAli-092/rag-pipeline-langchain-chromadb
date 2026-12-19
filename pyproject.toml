@@ -1,0 +1,34 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Retrieval-Augmented Generation pipeline: PDF/TXT/CSV ingestion, Sentence-Transformer embeddings, ChromaDB vector store and Groq LLM answers."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "DanishAli-092", email = "da2275580@gmail.com" }
+]
+requires-python = ">=3.12"
+keywords = ["rag", "langchain", "chromadb", "groq", "llm", "sentence-transformers"]
+dependencies = [
+    "chromadb>=1.5.9",
+    "faiss-cpu>=1.16.1",
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.5",
+    "langchain-groq>=1.2.1",
+    "pymupdf>=2.2",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+]
+
+[project.urls]
+Repository = "https://github.com/DanishAli-092/rag-pipeline-langchain-chromadb"
+
+[project.scripts]
+rag = "rag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
